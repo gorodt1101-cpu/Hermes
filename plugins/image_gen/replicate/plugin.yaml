@@ -1,0 +1,7 @@
+name: replicate
+version: 1.0.0
+description: "Replicate image generation backend. Default model: Google Nano Banana 2 (Gemini 3.1 Flash Image); FLUX 2 Pro also available. Text-to-image."
+author: NousResearch
+kind: backend
+requires_env:
+  - REPLICATE_API_TOKEN

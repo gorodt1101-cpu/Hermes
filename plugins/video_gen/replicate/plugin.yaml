@@ -1,0 +1,7 @@
+name: replicate
+version: 1.0.0
+description: "Replicate video generation backend. Default model: Google Veo 3.1 (native audio). Supports text-to-video and image-to-video."
+author: NousResearch
+kind: backend
+requires_env:
+  - REPLICATE_API_TOKEN
